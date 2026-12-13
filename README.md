@@ -23,6 +23,14 @@ Get the latest APK from the [Releases](https://github.com/SnzLabs/starsat-remote
 - **English interface**, large easy-to-press buttons
 - Remembers the last model you used
 
+## Screenshots
+
+| Model selection | Remote |
+| --- | --- |
+| ![Model selection](screenshots/models.jpg) | ![Remote](screenshots/remote.jpg) |
+
+![Remote close-up](screenshots/remote-close.jpg)
+
 ## Requirements
 
 - An Android phone **with a built-in IR blaster** (infrared transmitter).
